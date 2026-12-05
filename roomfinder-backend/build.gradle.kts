@@ -1,11 +1,11 @@
 import org.springframework.boot.gradle.plugin.SpringBootPlugin
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.spring") version "2.4.21"
-    kotlin("kapt") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.spring") version "2.5.0"
+    kotlin("kapt") version "2.5.0"
     id("org.springframework.boot") version "4.2.0"
-    id("com.google.cloud.tools.jib") version "3.5.4"
+    id("com.google.cloud.tools.jib") version "3.5.5"
     id("com.diffplug.spotless") version "8.12.0"
     id("jacoco")
     id("jvm-test-suite")
@@ -74,7 +74,7 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-data-r2dbc-test")
     testImplementation("org.springframework.boot:spring-boot-starter-flyway-test")
     testImplementation("org.springframework.boot:spring-boot-testcontainers")
-    testImplementation("io.mockk:mockk:1.14.12")
+    testImplementation("io.mockk:mockk:1.14.13")
     testImplementation("com.ninja-squad:springmockk:5.0.1")
     testImplementation("org.wiremock:wiremock-standalone:3.13.2")
     testImplementation("io.projectreactor:reactor-test")
