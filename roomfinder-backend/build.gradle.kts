@@ -5,7 +5,7 @@ plugins {
     kotlin("plugin.spring") version "2.5.0"
     kotlin("kapt") version "2.5.0"
     id("org.springframework.boot") version "4.2.0"
-    id("com.google.cloud.tools.jib") version "3.5.5"
+    id("com.google.cloud.tools.jib") version "3.5.6"
     id("com.diffplug.spotless") version "8.12.0"
     id("jacoco")
     id("jvm-test-suite")
