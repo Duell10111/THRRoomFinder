@@ -13,6 +13,11 @@
   },
   "packageRules": [
     {
+      "description": "Hold Kotlin below the newest version GitHub CodeQL can analyse (currently < 2.4.30); raise once CodeQL supports newer Kotlin",
+      "matchPackageNames": ["/^org\\.jetbrains\\.kotlin[.:]/"],
+      "allowedVersions": "<2.4.30"
+    },
+    {
       "description": "Merge non-major updates once all checks (incl. E2E) pass; every merge to main deploys, so only on Monday mornings",
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
       "automerge": true
