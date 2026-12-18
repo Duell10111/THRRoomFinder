@@ -4,7 +4,7 @@ plugins {
     kotlin("jvm") version "2.4.21"
     kotlin("plugin.spring") version "2.4.21"
     kotlin("kapt") version "2.4.21"
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("com.google.cloud.tools.jib") version "3.5.6"
     id("com.diffplug.spotless") version "8.12.0"
     id("jacoco")
