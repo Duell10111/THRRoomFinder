@@ -1,5 +1,33 @@
 # Changelog
 
+## [0.2.3](https://github.com/Duell10111/THRRoomFinder/compare/v0.2.2...v0.2.3) (2026-12-19)
+
+
+### 🐛 Bugfixes
+
+* **deps:** pin Kotlin below 2.4.30 for CodeQL support ([#135](https://github.com/Duell10111/THRRoomFinder/issues/135)) ([1fdc87c](https://github.com/Duell10111/THRRoomFinder/commit/1fdc87c02df43ab53f165a485c6b03641400a996))
+* **deps:** update all non-major dependencies ([#121](https://github.com/Duell10111/THRRoomFinder/issues/121)) ([fda3571](https://github.com/Duell10111/THRRoomFinder/commit/fda3571d645247a17ab356e5e691d1372d9461ab))
+* **deps:** update all non-major dependencies ([#131](https://github.com/Duell10111/THRRoomFinder/issues/131)) ([c7b259a](https://github.com/Duell10111/THRRoomFinder/commit/c7b259aa9253d2690129bd40ab2f6de5a0d8b777))
+* **deps:** update all non-major dependencies ([#143](https://github.com/Duell10111/THRRoomFinder/issues/143)) ([519aa7f](https://github.com/Duell10111/THRRoomFinder/commit/519aa7f15a576b09c04ddefe7430ac9a60980a93))
+* **deps:** update all non-major dependencies ([#144](https://github.com/Duell10111/THRRoomFinder/issues/144)) ([d906694](https://github.com/Duell10111/THRRoomFinder/commit/d90669463b425173d5541c45b3dcd1479e2b95f3))
+* **deps:** update all non-major dependencies ([#94](https://github.com/Duell10111/THRRoomFinder/issues/94)) ([3c6d5a9](https://github.com/Duell10111/THRRoomFinder/commit/3c6d5a9b8e265d243d3078d39f6a71a63cd06b90))
+* make E2E tests deterministic for dependency updates ([#97](https://github.com/Duell10111/THRRoomFinder/issues/97)) ([9356606](https://github.com/Duell10111/THRRoomFinder/commit/9356606699c8d5f9d7d740d281f048f6f165e916))
+* preserve geometry in occupancy features for worker cloning ([#100](https://github.com/Duell10111/THRRoomFinder/issues/100)) ([56cf0bf](https://github.com/Duell10111/THRRoomFinder/commit/56cf0bfb720b1599ca38fafb429a5d62ba9910f3))
+
+
+### 🔧 Chore
+
+* **deps:** lock file maintenance ([#103](https://github.com/Duell10111/THRRoomFinder/issues/103)) ([891edcd](https://github.com/Duell10111/THRRoomFinder/commit/891edcd9016f492037e5b3f80979bd77a5c58b11))
+* **deps:** lock file maintenance ([#117](https://github.com/Duell10111/THRRoomFinder/issues/117)) ([b4b059d](https://github.com/Duell10111/THRRoomFinder/commit/b4b059d07e86b674afac94288f1d47a2e38b01a4))
+* **deps:** lock file maintenance ([#118](https://github.com/Duell10111/THRRoomFinder/issues/118)) ([32a9080](https://github.com/Duell10111/THRRoomFinder/commit/32a9080f2cf2028734b82e71d07f4a0619b55e54))
+* **deps:** lock file maintenance ([#119](https://github.com/Duell10111/THRRoomFinder/issues/119)) ([3e9ddaa](https://github.com/Duell10111/THRRoomFinder/commit/3e9ddaaec409a6428a4e07ca33abb20ae27c6e5d))
+* **deps:** lock file maintenance ([#120](https://github.com/Duell10111/THRRoomFinder/issues/120)) ([4fbab2a](https://github.com/Duell10111/THRRoomFinder/commit/4fbab2aed34f110764e97bd36e08ced4d3016ed7))
+* **deps:** lock file maintenance ([#137](https://github.com/Duell10111/THRRoomFinder/issues/137)) ([deeb181](https://github.com/Duell10111/THRRoomFinder/commit/deeb18132ce4253f47c69b3476cd9b4f68733e57))
+* **deps:** update all non-major dependencies ([#134](https://github.com/Duell10111/THRRoomFinder/issues/134)) ([c649cc8](https://github.com/Duell10111/THRRoomFinder/commit/c649cc8beb335a2103f87d7f91a9edf3ffd05beb))
+* **deps:** update all non-major dependencies ([#147](https://github.com/Duell10111/THRRoomFinder/issues/147)) ([85b0994](https://github.com/Duell10111/THRRoomFinder/commit/85b09947fda71dc564d98756d9f8cd07a885cdf5))
+* **deps:** update dependency mysql2 to v3.26.6 ([#132](https://github.com/Duell10111/THRRoomFinder/issues/132)) ([59d97a2](https://github.com/Duell10111/THRRoomFinder/commit/59d97a2ae5614b2c0e705d090aa9c38da1abc83c))
+* **deps:** update gradle to v9.9.3 ([#114](https://github.com/Duell10111/THRRoomFinder/issues/114)) ([3bf6637](https://github.com/Duell10111/THRRoomFinder/commit/3bf663765bfb5f4851b0143ced5ecd7fdd1dd2c6))
+
 ## [0.2.2](https://github.com/Duell10111/THRRoomFinder/compare/v0.2.1...v0.2.2) (2026-10-15)
 
 
