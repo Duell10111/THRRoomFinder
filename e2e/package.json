@@ -7,7 +7,7 @@
     "test": "node run.mjs"
   },
   "devDependencies": {
-    "firebase-tools": "15.40.0",
+    "firebase-tools": "16.0.1",
     "geojson-vt": "5.0.4",
     "vt-pbf": "3.1.3"
   }
