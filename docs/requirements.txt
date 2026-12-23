@@ -2,4 +2,4 @@ furo==2025.12.19
 myst-parser==5.2.1
 sphinx==9.2.0
 sphinx-copybutton==0.5.2
-sphinxcontrib-openapi==0.10.0
+sphinxcontrib-openapi==0.11.0
