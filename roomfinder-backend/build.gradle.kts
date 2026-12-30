@@ -52,11 +52,11 @@ dependencies {
     implementation("org.postgresql:r2dbc-postgresql") // Implementation needed for Config Adaptions
 
     // Springdoc
-    implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.3.0")
+    implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.3.1")
 
     // Mapping
-    implementation("org.mapstruct:mapstruct:1.6.3")
-    kapt("org.mapstruct:mapstruct-processor:1.6.3")
+    implementation("org.mapstruct:mapstruct:1.7.0")
+    kapt("org.mapstruct:mapstruct-processor:1.7.0")
 
     // HTML Parser
     implementation("org.jsoup:jsoup:1.24.1")
